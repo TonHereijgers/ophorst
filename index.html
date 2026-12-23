@@ -28,24 +28,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;backgroun
 #balk [aria-current=page]{color:var(--lime)}#balk [aria-current=page]::before{content:"";position:absolute;top:0;left:22%;right:22%;height:4px;background:var(--lime);border-radius:0 0 4px 4px}
 #smal{background:var(--blue);padding:12px max(16px,4vw)}#smal img{width:170px;display:block}
 </style>
-<style>
-dialog{border:0;padding:0;color:var(--ink);background:var(--bg);width:min(560px,100%);max-width:none;max-height:86dvh;margin:auto auto 0;border-radius:18px 18px 0 0;overflow-y:auto}dialog::backdrop{background:#03163899}
-@media(min-width:700px){dialog{margin:auto;border-radius:18px}}
-#vel{padding:18px max(16px,4vw) 26px;display:grid;gap:12px}#vel h2{font-size:29px;padding-right:48px}#vel label{font-weight:600;display:grid;gap:4px}
-#vel input:not([type=checkbox]){width:100%;height:48px;border:2px solid var(--line);border-radius:10px;padding:0 12px;background:transparent;font-size:17px}
-#dicht{position:absolute;right:10px;top:10px;width:48px;height:48px;font-size:28px;line-height:1}
-.demo{background:#ffc929;color:#0a2252;border-radius:10px;padding:9px 12px;font-size:14px;line-height:1.4}
-.vink{display:flex!important;grid-template-columns:none;align-items:center;gap:12px!important;min-height:44px;border-top:1px solid var(--line)}.vink input{width:24px;height:24px;accent-color:#0d5bd8}.vink b{margin-left:auto;font:700 23px "Fira Sans Condensed",sans-serif}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{min-height:46px;padding:0 16px;border:2px solid var(--line);border-radius:10px;font-weight:600}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.vfout{color:light-dark(#b3261e,#ffb4a8);font-weight:600}.vfout:empty{display:none}
-.vel2{overflow-x:auto;border:1px solid var(--line);border-radius:8px 8px 0 0;max-height:46dvh;overflow-y:auto}.vel2 table{border-collapse:collapse;font-size:14px;width:100%}.vel2 th,.vel2 td{border:1px solid var(--line);padding:7px 10px;text-align:left;white-space:nowrap;font-weight:400}.vel2 thead th,.vel2 th{background:var(--pick);color:var(--soft);text-align:center;font-size:13px}.vel2 tr.k td{font-weight:600;background:#0d3f91;color:#fff;border-color:#0d3f91}.vel2 td{height:35px}.vel2 .ik td{background:light-dark(#e3f6c0,#2f5a1c)}
-.bladen{display:flex;overflow-x:auto;gap:2px;margin-top:-12px;background:var(--pick);border-radius:0 0 8px 8px}.bladen button{flex:none;min-height:46px;padding:0 13px;font-size:14px;font-weight:600;color:var(--soft)}.bladen [aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:inset 0 -4px 0 #79b414}
-.stuur{display:grid;place-items:center;text-decoration:none;text-align:center;margin-top:8px}.stuur.uitk{opacity:.55}
-.gl h3{font-size:21px;margin:12px 0 2px}.gl p{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:7px 0;align-items:baseline}.gl p b{font:700 21px "Fira Sans Condensed",sans-serif}.gl .ik{font-weight:600;color:light-dark(#3f7600,#a4e02c)}
-.lnk{font-weight:600;text-decoration:underline;min-height:44px;font-size:14px;text-align:left;display:block;padding:0}
-.groepk{color:inherit;text-decoration:none;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:54px;border-radius:12px;background:var(--pick);padding:0 16px;font-weight:600;margin:10px 0}.groepk::after{content:"";width:9px;height:9px;border:solid currentColor;border-width:3px 3px 0 0;transform:rotate(45deg)}
-</style>
-<dialog id="dlg" aria-labelledby="velT"><button id="dicht" aria-label="Sluiten">×</button><div id="vel"></div></dialog>
+
 <nav id="balk" aria-label="Onderdelen"><div>
 <button data-naar="training"><svg viewBox="0 0 24 24"><circle cx="15" cy="4" r="2"/><path d="M4 12l4-4 5 1 2 4 4 1M12 9l-3 6 4 3v4M9 15l-2 3H3"/></svg>Training</button>
 <button data-naar="schema"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2v5M16 2v5"/></svg>Schema</button>
@@ -187,9 +170,9 @@ footer{background:var(--deep);padding-block:18px 100px;font-size:14px;color:#d6e
 </style>
 <div data-v="wedstrijden" hidden><section id="volg"><div class="in"><div><p id="vWanneer"></p><h2 id="vNaam"></h2><p id="vInfo"></p></div><div id="dagen"></div></div></section>
 <section class="vlak"><div class="in"><div class="filt" id="filt" role="group" aria-label="Filter"></div><div id="races"></div>
-<h2 style="margin:26px 0 0">Gelopen</h2><p class="sm">Vul je tijd in en deel hem met de groep. In de groepslijst blijft hij bewaard.</p><button class="knop" id="vrij" style="width:100%;margin:12px 0 4px">Uitslag invullen</button><div id="gelopen"></div>
+
 <p class="sm" style="margin-top:18px;max-width:65ch">Groen is in het Westland zelf. Gecontroleerd op 22 december 2026. Data en afstanden kunnen wijzigen, dus kijk voor je inschrijft op de site van de organisatie.</p></div></section></div>
-<datalist id="namen"></datalist>
+
 <footer><div class="in"><p>De i-waarde is de intensiteit. i=5 is je wedstrijdtempo op de 10 km, een lager getal is rustiger. De blokken op i=1 tussen de intervallen zijn dribbel herstelpauze.</p><p>Je 10 km-tijd, afvinkjes en wedstrijden staan alleen op je eigen toestel. Zet de pagina op je beginscherm en open hem daar, dan blijven ze het best bewaard.</p></div></footer>
 
 <script>lg2.src=lg1.src;
@@ -475,44 +458,8 @@ function races(){const L=komend(),mijn=L.find(gaat),v=mijn||L[0];
   const rest=q.d.length>1?q.d.filter(x=>x>q.k).map(x=>dt(x).getDate()+' '+MND[dt(x).getMonth()].kort()):[];
   o+=`<div class="race ${q.w?'w':''}"><span class="d"><b>${d.getDate()}</b>${DG[d.getDay()].slice(0,2)}</span><span><strong>${esc(q.n)}</strong><span class="sm">${esc(q.p)}, ${q.a.map(km).join(' / ')}${q.a.at(-1)<20?' km':''}${q.x?'. '+q.x[0].toUpperCase()+esc(q.x.slice(1)):''}${rest.length?', daarna '+rest.join(', '):''}${q.u?`<br><a href="${q.u}" target="_blank" rel="noopener">Naar de site</a>`:''}</span></span><button class="mee" data-mee="${esc(q.n)}" aria-pressed="${gaat(q)}" aria-label="Ik doe mee met ${esc(q.n)}">${gaat(q)?'Ik ga!':'Ik ga'}</button></div>`});
  $('races').innerHTML=Q.length?o+'</div>'+(Z.length>Q.length?`<button class="knop" id="meer" style="width:100%;margin-top:14px">Toon alle ${Z.length} wedstrijden</button>`:'')+(fi<2&&heel?'<p class="sm" style="margin-top:12px">De Beachrun in Monster was in 2026 op 21 november. De datum voor 2027 is nog niet bekend.</p>':''):`<p class="leeg">${fi===6?'Tik bij een wedstrijd op "Ik ga", dan staat hij hier en telt de teller bovenaan voor je af.':'Geen wedstrijden gevonden met dit filter.'}</p>`;
- gelopen();
- $('namen').innerHTML=R.map(q=>`<option value="${esc(q.n)}">`).join('')}
-// ---------- afstanden en tijden ----------
-const AF=[[5,'5 km'],[10,'10 km'],[H,'Halve'],[M,'Marathon']];
-const tijd=s=>{s=Math.round(s);const u=Math.floor(s/3600);return u?u+':'+String(Math.floor(s%3600/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'):mmss(s)};
-
-const afn=a=>(AF.find(x=>x[0]===a)||[0,nl(a)+' km'])[1];
-function leesTijd(v,a){const q=v.split(':').map(Number),s=q.reduce((x,y)=>x*60+y,0),t=s/a;if(q.length<2||q.slice(1).some(x=>x>59))return{e:'Vul je tijd in als minuten en seconden, zoals 4530 voor 45:30.'};if(t<140||t>900)return{e:`${tijd(s)} op ${afn(a)} is ${mmss(t)} per km. Klopt de afstand?`};return{s}}
-// ---------- gelopen wedstrijden ----------
-function gelopen(){const L=[];R.forEach(q=>q.d.forEach(d=>{const u=st.pr.find(p=>p.n===q.n&&p.d===d);if(d<=vandaag&&(u||st.mee[q.n]===d||dagen(d)>=-35))L.push({q,d,u})}));st.pr.forEach(u=>{if(u.n&&u.d&&!L.some(x=>x.u===u))L.push({q:{n:u.n,p:''},d:u.d,u})});L.sort((a,b)=>a.d<b.d?1:-1);
- $('gelopen').innerHTML=L.length?L.map(({q,d,u})=>`<div class="race ${q.w?'w':''}"><span class="d"><b>${dt(d).getDate()}</b>${MND[dt(d).getMonth()].kort()}</span><span><strong>${esc(q.n)}</strong><span class="sm">${u?afn(u.a)+', '+mmss(u.s/u.a)+' /km':esc(q.p)}</span>${u?`<button class="lnk" data-deeltijd="${st.pr.indexOf(u)}">${gedeeld({w:'tijd',n:q.n,d,s:u.s})?'Nog eens delen':'Deel met de groep'}</button>`:''}</span><button class="mee" data-uitslag="${esc(q.n)}|${d}" ${u?'style="font:700 22px Fira Sans Condensed,sans-serif" aria-label="Pas tijd aan, '+tijd(u.s)+'"':''}>${u?tijd(u.s):'Vul tijd in'}</button></div>`).join(''):'<p class="leeg" style="margin-top:10px">Wedstrijden uit de kalender komen hier vanzelf te staan zodra ze zijn gelopen.</p>'}
-// ---------- delen met de groep ----------
-// echte Google-koppeling: formulier met vooraf ingevulde velden, lijst als spreadsheet
-const FORM='https://docs.google.com/forms/d/e/1FAIpQLScxruXu4XoFovMXHc3yDmY9a598mHFTfoWeeDdn1P9vu2HnNg/viewform',LIJST='https://docs.google.com/spreadsheets/d/1-PGS1-TBlZXnRtjUdEAkFUtAzuOKwI0_6jxKv94B8v0/edit',SRT={gaat:'Ik ga',tijd:'Uitslag'};
-let uit=null;
-const toonVel=h=>{$('vel').innerHTML=h;if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0};
-const lang0=x=>{x=Math.round(x);return Math.floor(x/3600)+':'+String(Math.floor(x%3600/60)).padStart(2,'0')+':'+String(x%60).padStart(2,'0')},metDat=(n,d)=>d?`${n} (${dt(d).getDate()} ${MND[dt(d).getMonth()].kort()} ${d.slice(0,4)})`:n;
-const formLink=z=>FORM+'?usp=pp_url&'+[['739142087',st.naam],['325646583',SRT[z.w]],['166463804',z.n?metDat(z.n,z.d):''],['1114344861',z.a?afn(z.a):''],['1983790063',z.s?lang0(z.s):'']].filter(x=>x[1]).map(([k,v])=>`entry.${k}=${encodeURIComponent(v)}`).join('&');
-let stuur=[];
-const zelfde=(y,z)=>y.w===z.w&&(z.w==='pr'?y.a===z.a&&y.s===z.s:y.n===z.n&&y.d===z.d&&y.s===z.s),gedeeld=z=>st.g.some(y=>zelfde(y,z));
-function deel(kop,regels,items){stuur=items;toonVel(`<h2 id="velT">${kop}</h2>${regels}<label for="vNaam2">Jouw voornaam<input id="vNaam2" autocomplete="given-name" maxlength="30" value="${esc(st.naam)}"></label><div id="links"></div><p class="sm">Het formulier opent met alles al ingevuld. Tik daar op Verzenden, dan staat het in de groepslijst. Iedereen met de link naar de lijst kan je naam zien.</p><a class="groepk" href="${LIJST}" target="_blank" rel="noopener">Bekijk de groepslijst</a>`);links()}
-function links(){$('links').innerHTML=stuur.map((z,i)=>{const t=z.w==='pr'?`${afn(z.a)} in ${tijd(z.s)}`:'';return st.naam?`<a class="knop stuur" data-stuur="${i}" href="${esc(formLink(z))}" target="_blank" rel="noopener">${t?(gedeeld(z)?'Opnieuw: ':'Deel ')+t:gedeeld(z)?'Open het formulier opnieuw':'Open het formulier'}</a>`:`<span class="knop stuur uitk">${t?t+': vul':'Vul'} eerst je voornaam in</span>`}).join('')}
-function vrijVel(o={}){uit={vrij:1,a:o.a||10};toonVel(`<h2 id="velT">Uitslag invullen</h2><label for="uNaam">Wedstrijd<input id="uNaam" list="namen" autocomplete="off" maxlength="60" placeholder="Bijvoorbeeld Rijk Zwaan Loop" value="${esc(o.n||'')}"></label><label for="uDag">Datum<input id="uDag" type="date" max="${vandaag}" value="${o.d||''}"></label><strong>Welke afstand liep je?</strong><div class="chips">${[5,10,15,H,M].map(x=>`<button data-ua="${x}" aria-pressed="${x===uit.a}">${afn(x)}</button>`).join('')}</div><label for="uTijd">Jouw tijd<input id="uTijd" inputmode="numeric" autocomplete="off" placeholder="45:30" value="${o.t||''}"></label><p class="sm">Typ alleen cijfers: 4530 wordt 45:30.</p><p class="vfout" id="vf" role="alert"></p><button class="knop" id="uBewaar">Bewaar mijn tijd</button>`)}
-function uitslagVel(){const{q,d,a}=uit,u=st.pr.find(p=>p.n===q.n&&p.d===d);toonVel(`<h2 id="velT">${esc(q.n)}</h2><p class="sm">${langDat(d)}${q.p?', '+esc(q.p):''}</p><strong>Welke afstand liep je?</strong><div class="chips">${q.a.map(x=>`<button data-ua="${x}" aria-pressed="${x===a}">${afn(x)}</button>`).join('')}</div><label for="uTijd">Jouw tijd<input id="uTijd" inputmode="numeric" autocomplete="off" placeholder="45:30" value="${u?tijd(u.s):''}"></label><p class="vfout" id="vf" role="alert"></p><button class="knop" id="uBewaar">Bewaar mijn tijd</button>${u?'<button class="lnk" id="uWis">Verwijder deze uitslag</button>':''}`)}
-$('dicht').onclick=()=>$('dlg').close();$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
-$('vel').addEventListener('input',e=>{if(e.target.id==='uTijd')e.target.value=cijfers(e.target.value);if(e.target.id==='vNaam2'){st.naam=e.target.value.trim();bewaar();links()}const f=$('vf');if(f)f.textContent=''});
-document.addEventListener('click',e=>{const t=e.target.closest('[data-stuur],[data-uitslag],[data-ua],[data-deeltijd],#vrij,[data-vrij],#uBewaar,#uWis,#klaar');if(!t)return;const x=t.dataset;
- if(x.stuur){const z=stuur[+x.stuur];if(!gedeeld(z))st.g.push({...z});bewaar();setTimeout(()=>{links();races()},400)}
- else if(t.id==='vrij'||x.vrij)vrijVel();
- else if(x.uitslag){const[n,d]=x.uitslag.split('|'),q=R.find(q=>q.n===n)||{n,p:'',a:[5,10,15,H,M]},u=st.pr.find(p=>p.n===n&&p.d===d);uit={q,d,a:u?u.a:q.a.includes(10)?10:q.a[0]};uitslagVel()}
- else if(x.ua){const v=$('uTijd').value;if(uit.vrij)return vrijVel({a:+x.ua,n:$('uNaam').value,d:$('uDag').value,t:v});uit.a=+x.ua;uitslagVel();$('uTijd').value=v}
- else if(t.id==='uBewaar'){if(uit.vrij){const n=$('uNaam').value.trim(),d=$('uDag').value;if(!n)return $('vf').textContent='Vul in welke wedstrijd je liep.';if(!d)return $('vf').textContent='Kies de datum.';if(d>vandaag)return $('vf').textContent='Deze datum ligt in de toekomst.';uit.q={n};uit.d=d}const z=leesTijd($('uTijd').value,uit.a);if(z.e)return $('vf').textContent=z.e;const i=st.pr.findIndex(p=>p.n===uit.q.n&&p.d===uit.d),nw={a:uit.a,s:z.s,d:uit.d,n:uit.q.n};if(i>=0)st.pr[i]=nw;else st.pr.push(nw);bewaar();races();
-  toonVel(`<h2 id="velT">Goed gelopen!</h2><p class="c" style="font-size:58px;color:light-dark(#0d5bd8,#a4e02c)">${tijd(z.s)}</p><p>${esc(uit.q.n)}, ${afn(uit.a)}. Dat is ${mmss(z.s/uit.a)} per km.</p><button class="knop" data-deeltijd="${st.pr.indexOf(nw)}">Deel met de groep</button><button class="lnk" id="klaar">Alleen voor mezelf houden</button>`)}
- else if(x.deeltijd){const p=st.pr[+x.deeltijd];deel('Mijn uitslag',`<p><strong>${esc(p.n)}</strong><br>${afn(p.a)} in ${tijd(p.s)}</p>`,[{w:'tijd',n:p.n,d:p.d,a:p.a,s:p.s}])}
- else if(t.id==='uWis'){st.pr=st.pr.filter(p=>!(p.n===uit.q.n&&p.d===uit.d));bewaar();races();$('dlg').close()}
- else if(t.id==='klaar')$('dlg').close();});
+}
 const alles=()=>{lijsten();blokken();paneel();tempo();races()};
-const cijfers=v=>{const g=v.replace(/\D/g,'').replace(/^0+/,'').slice(0,5);return g.length<3?g:g.length<5?g.slice(0,-2)+':'+g.slice(-2):g[0]+':'+g.slice(1,3)+':'+g.slice(3)};
 document.addEventListener('click',e=>{const t=e.target.closest('[data-fi],[data-mee],#meer');if(!t)return;const x=t.dataset;
  if(x.fi){const l=$('filt').scrollLeft;fi=+x.fi;heel=false;races();$('filt').scrollLeft=l}
  else if(x.mee){const q=komend().find(q=>q.n===x.mee);if(gaat(q))delete st.mee[q.n];else st.mee[q.n]=q.k;bewaar();lijsten();paneel();const l=$('filt').scrollLeft;races();$('filt').scrollLeft=l}
