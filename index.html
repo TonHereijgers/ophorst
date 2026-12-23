@@ -151,7 +151,7 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
 .wk .nu .c{color:light-dark(#0d5bd8,#a4e02c)}
 .mini{display:flex;align-items:flex-end;height:26px;gap:1px;overflow:hidden}.mini i{border-radius:2px 2px 0 0}
 @media(min-width:900px){.wk>div{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}.wk button{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;align-items:start;border:0;border-radius:0 0 8px 8px;padding:12px 8px}.wk button:hover{background:var(--pick)}.mini{order:3}}
-footer{background:var(--deep);padding-block:18px 100px;font-size:14px;color:#d6e4ff}footer img{width:210px;display:block;margin-bottom:16px}footer p{max-width:68ch}footer p+p{margin-top:4px}
+footer{background:var(--deep);padding-block:18px 100px;font-size:14px;color:#d6e4ff}footer img{width:210px;display:block;margin-bottom:16px}footer p{max-width:68ch}footer:has(.in[hidden]){padding-block:0 calc(62px + env(safe-area-inset-bottom,0px))}footer p+p{margin-top:4px}
 </style>
 <section id="alles" data-v="schema" hidden><div class="in"><div class="top"><div><h2>Het hele schema</h2><p class="sm" id="teller"></p></div><div class="kies" data-kies role="group" aria-label="Afstand van de Long Run"></div></div><div id="nuBlok"><div id="weken"></div></div>
 <h2 id="hEerder">Eerdere schema's</h2><div id="oudBlok"></div></div></section>
@@ -176,7 +176,7 @@ footer{background:var(--deep);padding-block:18px 100px;font-size:14px;color:#d6e
 
 <p class="sm" style="margin-top:18px;max-width:65ch">Groen is in het Westland zelf. Gecontroleerd op 22 december 2026. Data en afstanden kunnen wijzigen, dus kijk voor je inschrijft op de site van de organisatie.</p></div></section></div>
 
-<footer><div class="in"><p>De i-waarde is de intensiteit. i=5 is je wedstrijdtempo op de 10 km, een lager getal is rustiger. De blokken op i=1 tussen de intervallen zijn dribbel herstelpauze.</p><p>Je 10 km-tijd, afvinkjes en wedstrijden staan alleen op je eigen toestel. Zet de pagina op je beginscherm en open hem daar, dan blijven ze het best bewaard.</p></div></footer>
+<footer><div class="in" data-v="training"><p>De i-waarde is de intensiteit. i=5 is je wedstrijdtempo op de 10 km, een lager getal is rustiger. De blokken op i=1 tussen de intervallen zijn dribbel herstelpauze.</p><p>Je 10 km-tijd, afvinkjes en wedstrijden staan alleen op je eigen toestel. Zet de pagina op je beginscherm en open hem daar, dan blijven ze het best bewaard.</p></div></footer>
 
 <script>lg2.src=lg1.src;
 String.prototype.kort=function(){return this=='maart'?'mrt':this.slice(0,3)};
